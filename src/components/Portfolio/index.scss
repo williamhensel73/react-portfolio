@@ -41,6 +41,7 @@
         .content {
             position: absolute;
             width: 100%;
+            box-sizing: border-box; // keeps the padding inside the card so text wraps instead of being cut off
             z-index: 3;
             padding: 10px 20px;
             transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
@@ -134,5 +135,13 @@
             height: 200px;
             max-width: calc(50% - 10px);
         }
-    }    
+    }
+}
+
+// Two cards side by side are too narrow for the titles on a phone.
+@media screen and (max-width: 600px) {
+    .container.portfolio-page .image-box {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
 }

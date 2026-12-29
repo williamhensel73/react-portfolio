@@ -37,7 +37,8 @@
         border: 0;
         background: #203354;
         height: 50px;
-        font-size: 18px;
+        font-family: 'Poppins';
+        font-size: 16px;
         color: white;
         padding: 0 20px;
         box-sizing: border-box;
@@ -48,19 +49,29 @@
         border: 0;
         background: #203354;
         height: 50px;
-        font-size: 18px;
+        font-family: 'Poppins';
+        font-size: 16px;
         color: white;
         padding: 20px;
         min-height: 150px;
         box-sizing: border-box;
     }
 
+    input::placeholder,
+    textarea::placeholder {
+        color: rgba(255, 255, 255, 0.75);
+        opacity: 1; // Firefox fades placeholders by default
+    }
+
+    // Same type and size as the "Contact me" button on the home page
     .flat-button {
         color: #203354;
-        font-size: 11px;
-        letter-spacing: 3px;
+        font-family: sans-serif;
+        font-size: 13px;
+        letter-spacing: 4px;
         text-decoration: none;
-        padding: 8px 10px;
+        padding: 10px 18px;
+        cursor: pointer;
         border: 1px solid #203354;
         float: left;
         border-radius: 4px;
@@ -68,7 +79,6 @@
         text-transform: uppercase;
         float: right;
         text-align: center;
-        margin-right: 10px;
 
         &:hover {
             background: #203354;

@@ -1,3 +1,8 @@
+// Each letter is an inline-block, so without this a line could break in the middle of a word.
+.animated-word {
+    white-space: nowrap;
+}
+
 .text-animate {
     display: inline-block;
     opacity: 0;

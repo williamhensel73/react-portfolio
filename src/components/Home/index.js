@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import AlaskaHensel from '../../assets/images/AlaskaHensel4.jpg'
-import HeadShot from '../../assets/images/HeadShot3.JPG'
+import HeadShot from '../../assets/images/HeadShot.JPG'
 import AnimatedLetters from '../AnimatedLetters/animatedLetters'
 import './index.scss'
 import { useEffect, useState } from 'react';

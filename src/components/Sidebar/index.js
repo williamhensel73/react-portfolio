@@ -41,7 +41,7 @@ const Sidebar = () => {
             <li>
                 <a target="_blank"
                  rel="noreferrer"
-                href="https://www.linkedin.com/in/william-hensel-940211250/"
+                href="https://www.linkedin.com/in/will-hensel/"
                 >
                     <FontAwesomeIcon icon={faLinkedin} color="#FFFFFF"/>
                 </a>
